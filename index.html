@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Be My Valentine? 💜</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <div class="container" id="mainContainer">
+
+        <!-- Landing Slide -->
+        <div class="slide active" id="slide0">
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYnJzcnlyMDZyM3NsYnB5cWd1ejFvdm1xcWp1c2V4bmw1ZTR0d2R0eCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/tIeCLkB8geYtW/giphy.gif"
+                    alt="Attention Bear" style="width: 100%; max-width: 300px; border-radius: 10px;">
+            </div>
+            <h1>Questions for <br><span class="special-text">Aleiyah Ysabela Magay</span> Only</h1>
+            <div class="buttons">
+                <button onclick="nextSlide(1)">Start</button>
+            </div>
+        </div>
+
+        <!-- Slide 1 -->
+        <div class="slide" id="slide1">
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGNoZ2Fjdm4wOTVtMTJhM252dTN2cnFxZW5lNWd5dmJwNmNuNTd5NiZlcD12MV9naWZzX3NlYXJjaCZjdD1n/CVmboe1gSW7W8/giphy.gif"
+                    alt="Thinking Bear" style="width: 100%; max-width: 300px; border-radius: 10px;">
+            </div>
+            <h1>Sino ang pinakamahal mo? (Full Name Only)</h1>
+            <textarea id="answer1" placeholder="Type your answer here..."
+                style="width: 100%; max-width: 300px; padding: 10px; border-radius: 10px; border: 2px solid #a663cc; font-family: 'Poppins', sans-serif; resize: none; height: 80px; margin-bottom: 20px;"></textarea>
+            <div class="buttons">
+                <button onclick="nextSlide(2)">Next</button>
+            </div>
+        </div>
+
+        <!-- Slide 2 -->
+        <div class="slide" id="slide2">
+            <div class="gif-container">
+                <img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExYWM0dmVkdHBqdXBibTNhanRseHc2MHEzbWp3OXRrZmJ2enEyNHc5OCZlcD12MV9naWZzX3NlYXJjaCZjdD1n/98MaHVwJOmWMz4cz1K/giphy.gif"
+                    alt="Sad Cute Bear" style="width: 100%; max-width: 300px; border-radius: 10px;">
+            </div>
+            <h1>Kahit lagi kita niaaway, kaya mo pa ba ako mahalin? ako parin ba?</h1>
+            <div class="buttons">
+                <button onclick="nextSlide(3)">Next</button>
+            </div>
+        </div>
+
+        <!-- Slide 3 (Final) -->
+        <div class="slide" id="slide3">
+            <div class="gif-container">
+                <img id="mainGif"
+                    src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExaXV2ZHlqZGY2cDFiMDNyNnQ1b2QxMjU2ZW1ndGZtNWtqczd6a3NmaCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/wvYNSqBAMDVx8CEYkt/giphy.gif"
+                    alt="Cute Valentine GIF" style="width: 100%; max-width: 300px; border-radius: 10px;">
+            </div>
+            <h1>Then will you be my Valentine this year and the following years to come? hehe 💜</h1>
+            <div class="buttons">
+                <button id="yesBtn">Yes 💕</button>
+                <button id="noBtn">No 😢</button>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Message Container -->
+    <div class="message-container" id="messageContainer">
+        <h2 id="finalMessage"></h2>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
